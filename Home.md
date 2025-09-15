@@ -1,1 +1,2 @@
-Welcome to the hit-the-git wiki!
+
+- [Getting Started](../Get-started-with-Git)
