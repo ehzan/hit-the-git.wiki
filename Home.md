@@ -1,2 +1,2 @@
 
-- [Getting Started](../Get-started-with-Git)
+- [Getting Started](./Get-started-with-Git)
